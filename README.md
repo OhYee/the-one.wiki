@@ -439,9 +439,9 @@ console port:	dtnd router's console port
 --------
 
  该模拟包包括一个名为“toolkit”的文件夹，其中包含用于生成输入和处理的脚本输出模拟器。
- 所有（目前包含的）脚本都是用Perl（http://www.perl.com/）编写的，因此您需要在运行脚本之前安装它。
+ 所有（目前包含的）脚本都是用Perl(http://www.perl.com/)编写的，因此您需要在运行脚本之前安装它。
  
- 一些后处理脚本使用gnuplot（http://www.gnuplot.info/）来创建图形。
+ 一些后处理脚本使用gnuplot(http://www.gnuplot.info/)来创建图形。
  对于大多数Unix / Linux和Windows环境，这两个程序都可以免费使用。对于Windows环境，可能需要将路径更改为某些脚本的可执行文件.
  
  `getStats.pl`
